@@ -12,7 +12,7 @@ import csv, hashlib, html as h, json, re
 ROOT = Path(__file__).parent
 SITE = "kanchvara.missioninvictus.com"
 # Meta Pixel ID (Events Manager). Empty = no pixel.
-META_PIXEL_ID = ""
+META_PIXEL_ID = "29136645936031842"
 # Microsoft Clarity project ID. Empty = off.
 CLARITY_ID = ""
 
