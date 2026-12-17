@@ -1,0 +1,40 @@
+<div class="wrap">
+  <div class="pd" id="pd">
+    <div class="gallery">
+      <div class="g-main"><div class="g-track" id="gTrack" tabindex="0" aria-label="Product photos"></div></div>
+      <div class="g-dots" id="gDots"></div>
+    </div>
+    <div>
+      <p class="crumbs"><a href="/">Shop</a> / <a id="crumbCat" href="/">Jewellery</a></p>
+      <h1 id="pTitle">Loading…</h1>
+      <p class="pd-rate" id="pRate"></p>
+      <div class="pd-price"><span class="price num" id="pPrice"></span><span class="mrp num" id="pMrp"></span><span class="save" id="pSave"></span></div>
+      <p class="tax">Inclusive of all taxes · Free delivery</p>
+      <div id="sizeBox" hidden>
+        <span class="field-label" id="sizeLabel">Choose size</span>
+        <div class="sizes" id="sizes" role="group" aria-labelledby="sizeLabel"></div>
+        <p class="size-err" id="sizeErr" hidden>Please choose a size first.</p>
+      </div>
+      <div class="pd-actions" id="actions">
+        <button class="btn ghost" type="button" id="addBtn">Add to bag</button>
+        <button class="btn" type="button" id="buyBtn">Buy now</button>
+      </div>
+      <ul class="perks">
+        <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="1.5"/><circle cx="12" cy="12" r="2.6"/></svg><span><b>Cash on Delivery</b> available (+₹49), or pay online and save it</span></li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 7h11v9h-11zM13.5 10h4l3 3v3h-7"/><circle cx="6.5" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg><span><b>Free delivery</b> in 4–7 days</span></li>
+        <li><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4h4"/></svg><span><b>Returns</b> for damaged or wrong items, with an unboxing video. <a href="/refund.html">Details</a></span></li>
+      </ul>
+      <div class="desc"><h2>About this piece</h2><p id="pDesc"></p>
+        <p class="note">Fashion jewellery (gold-plated / imitation), not real gold. Colour may look slightly different on your screen.</p></div>
+    </div>
+  </div>
+  <section class="more" aria-labelledby="moreTitle">
+    <div class="rule-head"><h2 id="moreTitle">You may also like</h2></div>
+    <div class="grid" id="more"></div>
+  </section>
+</div>
+<div class="buybar" id="buybar" aria-hidden="true">
+  <span class="bb-price num" id="bbPrice"></span>
+  <button class="btn ghost" type="button" id="bbAdd" tabindex="-1">Add to bag</button>
+  <button class="btn" type="button" id="bbBuy" tabindex="-1">Buy now</button>
+</div>

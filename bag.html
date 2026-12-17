@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Your bag — Kanchvara</title>
+<meta name="description" content="Your Kanchvara bag and checkout.">
+<meta name="theme-color" content="#4a0d17">
+<link rel="canonical" href="https://kanchvara.missioninvictus.com/bag.html">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kanchvara">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Your bag — Kanchvara">
+<meta property="og:description" content="Your Kanchvara bag and checkout.">
+<meta property="og:url" content="https://kanchvara.missioninvictus.com/bag.html">
+<meta property="og:image" content="https://kanchvara.missioninvictus.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>window.kvTrack=function(){}</script>
+
+<link rel="preload" href="/fonts/rozhaone-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/mukta-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=0150d57d">
+<meta name="robots" content="noindex">
+</head>
+<body class="page-bag">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/" aria-label="Kanchvara home"><span class="brand-word">Kanchvara</span><span class="brand-sub">the finest gold look</span></a>
+    <a class="nav-bag" href="/bag.html" aria-label="Bag, 0 items" data-bag-link><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 10V6.5a3 3 0 0 1 6 0V10"/></svg><span class="bag-count" data-bag-count hidden>0</span></a>
+  </div>
+  <div class="trust-strip"><span>Cash on Delivery</span><span aria-hidden="true">·</span><span>Free delivery</span><span aria-hidden="true">·</span><span>Easy returns</span></div>
+</header>
+<main id="main" data-clarity-mask="true">
+<div class="wrap">
+  <div id="emptyBag" class="empty-bag" hidden>
+    <h1>Your bag is empty</h1>
+    <p>Kuch pasand aaya? Add it and it will wait here.</p>
+    <a class="btn" href="/#shop">Shop the collection</a>
+  </div>
+
+  <div id="bagView" class="bag" hidden>
+    <div>
+      <h1>Your bag</h1>
+      <div class="panel" style="margin-top:12px">
+        <div id="lines"></div>
+      </div>
+
+      <form class="panel form" id="addr" novalidate style="margin-top:16px" aria-labelledby="addrTitle">
+        <h2 id="addrTitle">Delivery address</h2>
+        <div class="fld"><label for="name">Full name</label><input id="name" name="name" autocomplete="name" required maxlength="80"></div>
+        <div class="fld"><label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10-digit mobile" required maxlength="14"></div>
+        <div class="fld"><label for="addressLine">House no., building, street</label><textarea id="addressLine" name="addressLine" autocomplete="street-address" required maxlength="300"></textarea></div>
+        <div class="row2">
+          <div class="fld"><label for="area">Area / locality <span class="opt">(optional)</span></label><input id="area" name="area" maxlength="120"></div>
+          <div class="fld"><label for="landmark">Landmark <span class="opt">(optional)</span></label><input id="landmark" name="landmark" maxlength="120"></div>
+        </div>
+        <div class="row2">
+          <div class="fld"><label for="pincode">PIN code</label><input id="pincode" name="pincode" inputmode="numeric" autocomplete="postal-code" required maxlength="6"></div>
+          <div class="fld"><label for="city">City</label><input id="city" name="city" autocomplete="address-level2" required maxlength="60"></div>
+        </div>
+        <div class="fld"><label for="state">State</label>
+          <select id="state" name="state" autocomplete="address-level1" required>
+            <option value="">Choose state</option>
+          </select></div>
+        <div class="fld"><label for="email">Email <span class="opt">(optional, for the receipt)</span></label><input id="email" name="email" type="email" autocomplete="email" maxlength="120"></div>
+      </form>
+    </div>
+
+    <aside class="panel" aria-labelledby="payTitle" style="position:sticky;top:110px">
+      <h2 id="payTitle">Payment</h2>
+      <div class="pay" role="radiogroup" aria-label="Payment method">
+        <label class="pay-opt"><input type="radio" name="pay" value="razorpay" checked><span><b>Pay online</b><small>UPI, GPay, PhonePe, card, net banking</small></span><span class="tag">Save ₹49</span></label>
+        <label class="pay-opt" id="codOpt"><input type="radio" name="pay" value="cod"><span><b>Cash on Delivery</b><small id="codNote">Pay cash when it arrives · +₹49 COD charge</small></span><span></span></label>
+      </div>
+      <div class="sum" style="margin-top:16px">
+        <div><span>Items (<span id="sItems">0</span>)</span><span class="num" id="sSub">₹0</span></div>
+        <div><span>Delivery</span><span class="free">FREE</span></div>
+        <div id="sCodRow" hidden><span>COD charge</span><span class="num">₹49</span></div>
+        <div class="tot"><span>Total</span><span class="num" id="sTot">₹0</span></div>
+      </div>
+      <p class="form-err" id="formErr" role="alert" hidden style="margin-top:12px"></p>
+      <button class="btn block" type="button" id="placeBtn" style="margin-top:14px">Place order</button>
+      <p class="fine">By placing the order you agree to our <a href="/terms.html">Terms</a> and <a href="/refund.html">Return policy</a>.</p>
+    </aside>
+  </div>
+
+  <div id="done" class="done" hidden>
+    <div class="frame">
+      <h1 tabindex="-1" id="doneTitle">Order placed!</h1>
+      <p>Thank you. Your order number is</p>
+      <p class="ono" id="doneNo"></p>
+      <p id="doneMsg"></p>
+      <p>Questions? <a style="color:#e7c873" href="https://wa.me/919795558442">WhatsApp us</a> with your order number.</p>
+      <a class="btn gold" href="/">Continue shopping</a>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <p class="foot-brand">Kanchvara</p>
+    <p class="foot-line">Kanchan + vara: the finest gold, for every function.</p>
+    <nav aria-label="Policies">
+      <a href="/">Shop</a><a href="/bag.html">Bag</a><a href="/shipping.html">Shipping</a><a href="/refund.html">Returns &amp; Refund</a>
+      <a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/contact.html">Contact</a>
+    </nav>
+    <p class="foot-small">Fashion / imitation jewellery, not real gold. Colours may vary slightly from photos.</p>
+    <p class="foot-small">© 2026 Kanchvara, a Mission Invictus brand · Bengaluru, Karnataka · Udyam UDYAM-KR-03-0789449</p>
+    <p class="foot-small"><a href="mailto:kanchvara@missioninvictus.com">kanchvara@missioninvictus.com</a> · <a href="https://wa.me/919795558442">WhatsApp us</a></p>
+  </div>
+</footer>
+<script src="https://api.missioninvictus.com/pay.js" defer></script><script src="/js/store.js?v=b4fb5d72" defer></script><script src="/js/bag.js?v=80b4a3bb" defer></script>
+</body>
+</html>
