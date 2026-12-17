@@ -14,7 +14,7 @@ SITE = "kanchvara.missioninvictus.com"
 # Meta Pixel ID (Events Manager). Empty = no pixel.
 META_PIXEL_ID = "29136645936031842"
 # Microsoft Clarity project ID. Empty = off.
-CLARITY_ID = ""
+CLARITY_ID = "zunq1ch2sb"
 
 VALUES = {
     "EMAIL": "kanchvara@missioninvictus.com",
