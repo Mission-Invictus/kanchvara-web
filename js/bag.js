@@ -148,7 +148,7 @@
     if (!window.MIPay) { showErr('Online payment is loading, please try again in a moment.'); return }
     window.kvTrack('AddPaymentInfo', { value: subtotal(), currency: 'INR', payment_method: 'online' })
     busy(true, 'Opening payment…')
-    window.MIPay.checkout({ product: 'kanchvara', data: data, theme: '#4a0d17', onOpen: () => busy(true, 'Waiting for payment…') })
+    window.MIPay.checkout({ product: 'kanchvara', data: data, theme: '#a8345e', onOpen: () => busy(true, 'Waiting for payment…') })
       .then((paid) => { const r = paid.result || {}; done(r.orderNo, r.amount || paid.amount, 'razorpay') })
       .catch((e) => {
         busy(false)

@@ -55,7 +55,7 @@ NAV = f"""<header class="site-nav">
 FOOT = """<footer class="site-foot">
   <div class="wrap foot-in">
     <p class="foot-brand">Kanchvara</p>
-    <p class="foot-line">Kanchan + vara: the finest gold, for every function.</p>
+    <p class="foot-line">Kanchan + vara: the finest gold, for every occasion.</p>
     <nav aria-label="Policies">
       <a href="/">Shop</a><a href="/bag.html">Bag</a><a href="/shipping.html">Shipping</a><a href="/refund.html">Returns &amp; Refund</a>
       <a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/contact.html">Contact</a>
@@ -124,7 +124,7 @@ def build(name, cfg):
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{h.escape(title)}</title>
 <meta name="description" content="{h.escape(desc)}">
-<meta name="theme-color" content="#4a0d17">
+<meta name="theme-color" content="#fbf1ee">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
