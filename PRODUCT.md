@@ -16,7 +16,7 @@ Indian women, 20–45, mostly on mid-range Android phones, who see a Facebook / 
 Kanchvara sells imitation / fashion jewellery (necklace sets, earrings, bangles, mangalsutras, rings, chains, anklets) at under ₹600. Success = an ad visitor finds a piece, trusts the shop, and places an order (COD or prepaid) in a few taps.
 
 ## Positioning
-"Har function ki shaan" (tagline chosen by owner 2026-12-18, replaced "Look rich, pay little"): bridal and festive gold-look jewellery that looks expensive, all under ₹600, free delivery, Cash on Delivery available.
+"Shine at every occasion" (2026-12-18: owner chose all-English site and ads, starting with Bengaluru; replaced "Har function ki shaan" and "Look rich, pay little"): bridal and festive gold-look jewellery that looks expensive, all under ₹600, free delivery, Cash on Delivery available.
 
 ## Operating Context
 - Traffic arrives from Meta ads straight to the home page or a product page, on mobile data.
@@ -31,7 +31,7 @@ Kanchvara sells imitation / fashion jewellery (necklace sets, earrings, bangles,
 
 ## Brand Commitments
 - Name: **Kanchvara** (from *kanchan* = gold + *vara* = best / blessing → "the finest gold").
-- Voice: English with short Hinglish lines (e.g. "Shaadi season ready").
+- Voice: English only for now (owner decision 2026-12-18). No Hinglish lines.
 - Must never read as "kaanch" (glass): lead with gold.
 
 ## Evidence on Hand

@@ -28,7 +28,7 @@ PRODUCTS = json.loads((ROOT / "data" / "products.json").read_text(encoding="utf-
 # name: (title, description, scripts, extra head, clarity-mask)
 PAGES = {
     "index": ("Kanchvara — Bridal & festive jewellery under ₹600 | Cash on Delivery",
-              "Gold-look necklace sets, earrings, bangles and mangalsutras that look rich and cost little. All under ₹600, free delivery, Cash on Delivery.",
+              "Gold-look necklace sets, earrings, bangles and mangalsutras that look expensive. All under ₹600, free delivery, Cash on Delivery.",
               '<script src="/js/store.js" defer></script><script src="/js/home.js" defer></script>', "", False),
     "p": ("Kanchvara jewellery", "Bridal & festive jewellery under ₹600. Free delivery, Cash on Delivery.",
           '<script src="/js/store.js" defer></script><script src="/js/product.js" defer></script>', "", False),
