@@ -15,8 +15,8 @@
 
   function render () {
     const ls = lines()
-    if (!ls.length) { $('bagView').hidden = true; $('emptyBag').hidden = false; return }
-    $('emptyBag').hidden = true; $('bagView').hidden = false
+    if (!ls.length) { $('bagView').hidden = true; $('emptyBag').hidden = false; $('paybar').classList.remove('show'); return }
+    $('emptyBag').hidden = true; $('bagView').hidden = false; if (typeof syncBar === 'function') setTimeout(syncBar, 0)
     $('lines').innerHTML = ls.map((l) => {
       const k = KV.keyOf(l)
       return '<div class="line"><img src="' + KV.esc(l.p.imgs[0]) + '" alt="" width="76" height="95">' +
@@ -41,6 +41,7 @@
     $('sSub').textContent = KV.rupees(sub)
     $('sCodRow').hidden = !isCod
     $('sTot').textContent = KV.rupees(sub + (isCod ? COD_FEE : 0))
+    $('pbTot').textContent = KV.rupees(sub + (isCod ? COD_FEE : 0))
     $('placeBtn').textContent = isCod ? 'Place COD order · ' + KV.rupees(sub + COD_FEE) : 'Pay ' + KV.rupees(sub) + ' securely'
   }
 
@@ -112,7 +113,7 @@
     const ids = KV.read().map((l) => l.id)
     window.kvTrack('Purchase', { value: amount, currency: 'INR', content_ids: ids, content_type: 'product', num_items: KV.count() })
     KV.clear()
-    $('bagView').hidden = true; $('done').hidden = false
+    $('bagView').hidden = true; $('paybar').classList.remove('show'); $('done').hidden = false
     $('doneNo').textContent = orderNo
     $('doneMsg').textContent = method === 'cod'
       ? 'We will call or WhatsApp you to confirm, then ship. Keep ' + KV.rupees(amount) + ' cash ready at delivery.'
@@ -156,6 +157,17 @@
         else showErr(e.message || 'Payment could not start. Please try again or choose Cash on Delivery.')
       })
   })
+
+  // phone: sticky bottom bar until the real button is on screen
+  let btnSeen = false
+  function syncBar () {
+    const show = !btnSeen && !$('bagView').hidden
+    $('paybar').classList.toggle('show', show); $('paybar').setAttribute('aria-hidden', String(!show)); $('pbBtn').tabIndex = show ? 0 : -1
+  }
+  $('pbBtn').addEventListener('click', () => $('placeBtn').click())
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { btnSeen = e.isIntersecting; syncBar() }).observe($('placeBtn'))
+  }
 
   fetch(API + '/config').then((r) => r.json()).then((j) => { const d = (j.data && j.data.data) || j.data || {}; if (d.codMax) { codMax = d.codMax; totals() } }).catch(() => {})
   KV.products().then((list) => { all = list; render() }).catch(() => { $('emptyBag').hidden = false })

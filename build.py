@@ -17,7 +17,7 @@ META_PIXEL_ID = "29136645936031842"
 CLARITY_ID = "zunq1ch2sb"
 
 VALUES = {
-    "EMAIL": "kanchvara@missioninvictus.com",
+    "EMAIL": "support@missioninvictus.com",
     "WA": "919795558442",
     "UDYAM": "UDYAM-KR-03-0789449",
     "UPDATED": "18 December 2026",

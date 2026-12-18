@@ -23,7 +23,26 @@
   function renderChips () {
     const cats = ['All'].concat(ORDER.filter((c) => all.some((p) => p.cat === c)))
     chips.innerHTML = cats.map((c) => '<button class="chip" type="button" aria-pressed="' + (c === cat) + '" data-cat="' + KV.esc(c) + '">' + KV.esc(c) + '</button>').join('')
+    const circles = document.getElementById('cats')
+    if (circles) {
+      circles.innerHTML = cats.filter((c) => c !== 'All').map((c) => {
+        const p = all.find((x) => x.cat === c)
+        return '<button class="cat" type="button" data-cat="' + KV.esc(c) + '"><span class="cat-img"><img src="' + KV.esc(p.imgs[0]) + '" alt="" width="72" height="72" loading="lazy"></span><span class="cat-name">' + KV.esc(c.replace(' & ', ' & ')) + '</span></button>'
+      }).join('')
+    }
   }
+  function pick (c) {
+    cat = c
+    chips.querySelectorAll('.chip').forEach((x) => x.setAttribute('aria-pressed', String(x.getAttribute('data-cat') === c)))
+    const u = new URL(location.href); if (c === 'All') u.searchParams.delete('c'); else u.searchParams.set('c', c)
+    history.replaceState(null, '', u)
+    render()
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('.cat[data-cat]'); if (!b) return
+    pick(b.getAttribute('data-cat'))
+    document.getElementById('shop').scrollIntoView({ behavior: 'smooth', block: 'start' })
+  })
 
   chips.addEventListener('click', (e) => {
     const b = e.target.closest('[data-cat]'); if (!b) return

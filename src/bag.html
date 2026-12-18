@@ -33,7 +33,7 @@
       </form>
     </div>
 
-    <aside class="panel" aria-labelledby="payTitle" style="position:sticky;top:110px">
+    <aside class="panel pay-panel" aria-labelledby="payTitle">
       <h2 id="payTitle">Payment</h2>
       <div class="pay" role="radiogroup" aria-label="Payment method">
         <label class="pay-opt"><input type="radio" name="pay" value="razorpay" checked><span><b>Pay online</b><small>UPI, GPay, PhonePe, card, net banking</small></span><span class="tag">Save ₹49</span></label>
@@ -50,6 +50,8 @@
       <p class="fine">By placing the order you agree to our <a href="/terms.html">Terms</a> and <a href="/refund.html">Return policy</a>.</p>
     </aside>
   </div>
+
+  <div class="paybar" id="paybar" aria-hidden="true"><span class="bb-price num" id="pbTot"></span><button class="btn" type="button" id="pbBtn" tabindex="-1">Place order</button></div>
 
   <div id="done" class="done" hidden>
     <div class="frame">
